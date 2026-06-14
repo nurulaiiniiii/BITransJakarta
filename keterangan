@@ -1,0 +1,28 @@
+Penjelasan Struktur Folder Project Business Intelligence (BI) Transjakarta:
+
+1. /project-bi (TransjakartaBI)
+   Folder root utama project BI Transjakarta.
+
+2. /.streamlit/
+   Berisi berkas konfigurasi untuk Streamlit dashboard, seperti tema warna dan server.
+
+3. /cache/
+   Tempat penyimpanan sementara data cache.
+
+4. /dashboard/
+   Berisi berkas kode sumber utama dashboard visualisasi interaktif (dashboard_transjakarta.py).
+
+5. /ETL/
+   Berisi berkas script ETL (etl_transjakarta.py) yang berfungsi melakukan ekstraksi, staging, cleaning, transformasi data, loading, dan implementasi ke PostgreSQL.
+
+6. /models/
+   Tempat penyimpanan model machine learning.
+
+7. /data mart.sql
+   Berkas SQL yang berisi query pembuatan data mart atau view analisis tambahan.
+
+8. /schema_dw.sql
+   Berkas SQL DDL yang mendefinisikan skema tabel fakta dan dimensi (Star Schema) pada Data Warehouse.
+
+9. /requirements.txt
+   Daftar library dependency Python yang diperlukan.
